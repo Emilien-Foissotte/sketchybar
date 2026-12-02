@@ -20,8 +20,8 @@ sketchybar --bar position=top height=40 blur_radius=30 color=0x40000000
 default=(
   padding_left=5
   padding_right=5
-  icon.font="Hack Nerd Font:Bold:17.0"
-  label.font="SF Pro:Semibold:17.0"
+  icon.font="SF Pro:Semibold:15.0"
+  label.font="SF Pro:Semibold:15.0"
   icon.color=0xffffffff
   label.color=0xffffffff
   icon.padding_left=4
@@ -120,10 +120,9 @@ sketchybar --add item clock right \
   icon="" \
   label.font="Hack Nerd Font:Italic:13.0" \
   icon.color=0x44FFFFFF \
-  label.color=0x44FFFFFF
-
-  # --add item cpu right \
-  # --set cpu update_freq=2 icon=􀧓  script="$PLUGIN_DIR/cpu.sh" \
+  label.color=0x44FFFFFF \
+  --add item cpu right \
+  --set cpu update_freq=2 icon=􀧓  script="$PLUGIN_DIR/cpu.sh"
 
 ##### Force all scripts to run the first time (never do this in a script) #####
 sketchybar --update
